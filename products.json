@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Навушники",
+    "category": "audio",
+    "categoryName": "Аудіо",
+    "price": 1500,
+    "description": "Якісний звук для музики, фільмів та ігор.",
+    "image": "https://assets.promptbase.com/Images%2F3FbZJz0rg4YRm7U4ifuG%2Fresized%2F1751495473870p_800x800.webp?alt=media&token=f49dfde3-7d80-4e3b-bf54-7e039d7dc4ce",
+    "tag": "Популярне"
+  },
+  {
+    "id": 2,
+    "name": "Клавіатура",
+    "category": "periphery",
+    "categoryName": "Периферія",
+    "price": 2000,
+    "description": "Комфортний набір тексту та точне керування.",
+    "image": "https://www.deskhero.ca/cdn/shop/files/DSC04789.jpg?v=1739475720&width=3000",
+    "tag": ""
+  },
+  {
+    "id": 3,
+    "name": "Мишка",
+    "category": "periphery",
+    "categoryName": "Периферія",
+    "price": 800,
+    "description": "Точність та швидкість у кожному русі.",
+    "image": "https://www.bequiet.com/admin/ImageServer.php?ID=a6d56a62053%40be-quiet.net&omitPreview=true&width=500",
+    "tag": ""
+  },
+  {
+    "id": 4,
+    "name": "Монітор",
+    "category": "display",
+    "categoryName": "Монітори",
+    "price": 4500,
+    "description": "Чітке зображення та більше простору для справ.",
+    "image": "https://img.ixbt.site/live/topics/preview/00/11/75/42/e673d2d740.jpg",
+    "tag": "Для роботи"
+  },
+  {
+    "id": 5,
+    "name": "Колонка",
+    "category": "audio",
+    "categoryName": "Аудіо",
+    "price": 1200,
+    "description": "Улюблена музика з тобою вдома та в дорозі.",
+    "image": "https://images.unsplash.com/photo-1549400854-b4300f444934?auto=format&fit=crop&fm=jpg&q=80&w=900",
+    "tag": ""
+  },
+  {
+    "id": 6,
+    "name": "Геймпад",
+    "category": "periphery",
+    "categoryName": "Периферія",
+    "price": 1700,
+    "description": "Більше контролю та емоцій у кожній грі.",
+    "image": "https://gmedia.playstation.com/is/image/SIEPDC/dualsense-techno-red-screenshot-01-en-07jan26?$100px$=",
+    "tag": ""
+  },
+  {
+    "id": 7,
+    "name": "Мікрофон",
+    "category": "periphery",
+    "categoryName": "Периферія",
+    "price": 2300,
+    "description": "Чистий голос для спілкування та творчості.",
+    "image": "https://www.stationvibration.co.za/cdn/shop/files/SV_RODE_NT1_KIT_SM6_NO_POPSHIELD_FRONT_1080x1080_5c9f6205-4020-46a0-b2b8-02c87ae2bba5.png?v=1759739190&width=823",
+    "tag": ""
+  },
+  {
+    "id": 8,
+    "name": "Вебкамера",
+    "category": "display",
+    "categoryName": "Монітори",
+    "price": 1100,
+    "description": "Якісне зображення для дзвінків та трансляцій.",
+    "image": "https://images-cdn.ubuy.qa/6958b9eeb031796ff80205f3-hp-320-fhd-webcam-usb-a-computer.jpg",
+    "tag": ""
+  }
+]
