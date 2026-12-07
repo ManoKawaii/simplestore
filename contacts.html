@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SimpleStore — Контакти</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contacts.css">
+
+    <script src="js/common.js" defer></script>
+    <script src="js/contacts.js" defer></script>
+</head>
+
+<body>
+    <div id="site-header"></div>
+
+    <main class="page-main">
+
+        <section class="page-intro container">
+            <p class="eyebrow">МИ НА ЗВ'ЯЗКУ</p>
+
+            <h1>
+                Контакти <span>SimpleStore</span>
+            </h1>
+
+            <p>
+                Залиш запитання — ми допоможемо зорієнтуватися
+                в асортименті.
+            </p>
+        </section>
+
+        <section class="container contacts-layout section">
+
+            <div class="contact-details">
+                <h2>Напиши нам</h2>
+
+                <p>
+                    Маєш запитання щодо товарів або замовлення?
+                    Скористайся формою зворотного зв'язку.
+                </p>
+
+                <div class="contact-detail">
+                    <small>ЕЛЕКТРОННА ПОШТА</small>
+                    <b>info@simplestore.ua</b>
+                </div>
+
+                <div class="contact-detail">
+                    <small>ГРАФІК РОБОТИ</small>
+                    <b>Пн–Пт: 09:00–18:00</b>
+                </div>
+
+                <div class="contact-detail">
+                    <small>АДРЕСА</small>
+                    <b>Україна</b>
+                </div>
+            </div>
+            
+            <form class="contact-form" id="contactForm">
+
+                <label for="contactName">Ім'я</label>
+                <input
+                    id="contactName"
+                    name="name"
+                    required
+                    placeholder="Твоє ім'я"
+                >
+
+                <label for="contactEmail">Електронна пошта</label>
+                <input
+                    id="contactEmail"
+                    name="email"
+                    type="email"
+                    required
+                    placeholder="name@example.com"
+                >
+
+                <label for="contactMessage">Повідомлення</label>
+                <textarea
+                    id="contactMessage"
+                    name="message"
+                    rows="5"
+                    required
+                    placeholder="Напиши своє запитання"
+                ></textarea>
+
+                <button class="btn" type="submit">
+                    Надіслати повідомлення
+                </button>
+
+                <p id="contactStatus" role="status"></p>
+            </form>
+
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <div id="site-modals"></div>
+</body>
+</html>

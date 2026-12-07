@@ -1,0 +1,12 @@
+.catalog-content {
+    padding-bottom: 70px;
+}
+
+.page-intro {
+    border-bottom: 1px solid var(--line);
+}
+
+#favoritesCount {
+    color: var(--orange);
+    margin-left: 4px;
+}
