@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="uk">
 <head>
@@ -66,4 +67,74 @@
     <div id="site-footer"></div>
     <div id="site-modals"></div>
 </body>
+=======
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SimpleStore — Каталог</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/catalog.css">
+
+    <script src="js/common.js" defer></script>
+    <script src="js/catalog.js" defer></script>
+</head>
+
+<body>
+    <div id="site-header"></div>
+
+    <main class="page-main">
+
+        <section class="page-intro container">
+            <p class="eyebrow">НАШ АСОРТИМЕНТ</p>
+
+            <h1>
+                Каталог <span>товарів</span>
+            </h1>
+
+            <p>
+                Обирай техніку для роботи, навчання,
+                ігор та щоденного комфорту.
+            </p>
+        </section>
+
+        <section class="container catalog-content">
+
+            <div class="filters" id="catalogFilters">
+                <button class="filter-button active" data-category="all">
+                    Усі товари
+                </button>
+
+                <button class="filter-button" data-category="audio">
+                    Аудіо
+                </button>
+
+                <button class="filter-button" data-category="periphery">
+                    Периферія
+                </button>
+
+                <button class="filter-button" data-category="display">
+                    Монітори
+                </button>
+
+                <button class="filter-button" data-category="favorites">
+                    Обране <span id="favoritesCount">0</span>
+                </button>
+            </div>
+
+
+            <div class="products-grid" id="productsGrid">
+                <p>Завантаження товарів...</p>
+            </div>
+
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <div id="site-modals"></div>
+</body>
+>>>>>>> 77a7cf8f78e589c8ef9886e3930872dd132b0824
 </html>
